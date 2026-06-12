@@ -1,0 +1,41 @@
+:root {
+  /* Fonts */
+  --font-display: 'Outfit', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Color Palette - Cyberpunk/Neon Dark Theme */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121e;
+  --bg-surface: rgba(22, 22, 38, 0.7);
+  --bg-glass: rgba(18, 18, 30, 0.6);
+  
+  --color-cyan: #00f2fe;
+  --color-purple: #9d4edd;
+  --color-green: #34d399;
+  
+  --color-primary-grad: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  --color-accent-grad: linear-gradient(135deg, #9d4edd 0%, #7209b7 100%);
+  --color-green-grad: linear-gradient(135deg, #34d399 0%, #059669 100%);
+
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(0, 242, 254, 0.15);
+  --border-glass: rgba(255, 255, 255, 0.05);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  --text-on-accent: #ffffff;
+
+  /* Spacers & Timings */
+  --shadow-glow: 0 0 20px rgba(0, 242, 254, 0.1);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.4);
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-slow: 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
